@@ -1,0 +1,213 @@
+/* Reset básico para manter o padrão em qualquer navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Cabeçalho e Filtros */
+.cabecalho {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cabecalho h1 {
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+.filtros-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.abas-categorias {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-aba {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #e9ecef;
+    color: #495057;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-aba:hover {
+    background-color: #dee2e6;
+}
+
+.btn-aba.ativo {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+.filtro-unidade select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Área de Chamados */
+.container-chamados {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+/* Estilo dos Cards */
+.card-chamado {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 5px solid #3498db; /* Cor indicativa da categoria */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cabecalho-card {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+.tag-unidade {
+    background-color: #ecf0f1;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.card-chamado h3 {
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+.sintese-ia {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+    background-color: #fdfbf7;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #f1eadd;
+}
+
+.rodape-card {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.seletor-status {
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #bdc3c7;
+    background-color: #ecf0f1;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* --- Área de Upload --- */
+.sessao-upload {
+    padding: 20px 40px;
+    background-color: #f4f7f6;
+}
+
+.area-upload {
+    background-color: #ffffff;
+    border: 2px dashed #bdc3c7;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.area-upload h2 {
+    color: #2c3e50;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.area-upload p {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Escondendo o input padrão feio do navegador */
+.input-escondido {
+    display: none;
+}
+
+.controles-upload {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-escolher-arquivo {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #bdc3c7;
+    transition: background-color 0.3s;
+}
+
+.btn-escolher-arquivo:hover {
+    background-color: #e2e6e8;
+}
+
+#nome-arquivo {
+    font-size: 14px;
+    color: #95a5a6;
+    font-style: italic;
+    min-width: 200px;
+    text-align: left;
+}
+
+.btn-processar {
+    background-color: #27ae60; /* Verde para indicar ação positiva/sucesso */
+    color: #ffffff;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-processar:hover {
+    background-color: #219653;
+}

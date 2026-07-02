@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignorar banco de dados
+chamados.db
+
+# Ignorar PDFs dos pacientes
+pdfs/
+
+# Ignorar chaves de API
+.env
+
+# Ignorar arquivos temporários do Python
+__pycache__/

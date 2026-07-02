@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Chamados | Comunicare</title>
+    <link rel="stylesheet" href="css\style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h1>Painel de Chamados</h1>
+        
+        <div class="filtros-container">
+          <div class="abas-categorias">
+                <button class="btn-aba ativo" data-alvo="solicitacao">Solicitações</button>
+                <button class="btn-aba" data-alvo="elogio">Elogios</button>
+                <button class="btn-aba" data-alvo="reclamacao">Reclamações</button>
+            </div>
+            <div class="filtro-unidade">
+                <label for="unidade">Unidade:</label>
+                <select id="unidade" name="unidade">
+                    <option value="todas">Todas as Unidades</option>
+                    <option value="unidade1">Unidade I - Vila Mariana</option>
+                    <option value="unidade2">Unidade II - Domingos Magno</option>
+                    <option value="unidade3">Unidade III - Timoteo Penteado</option>
+                    <option value="unidade4">Unidade IV - Jardim Zaira</option>
+
+                </select>
+            </div>
+        </div>
+        
+    </header>
+    <section class="sessao-upload">
+        <div class="area-upload">
+            <h2>Processar Novo Chamado</h2>
+            <p>Faça o upload do PDF</p>
+            
+           <form onsubmit="return false;">
+                <input type="file" id="arquivo-pdf" accept=".pdf" class="input-escondido">
+                
+                <div class="controles-upload">
+                    <label for="arquivo-pdf" class="btn-escolher-arquivo">📄 Escolher PDF</label>
+                    <span id="nome-arquivo">Nenhum arquivo selecionado</span>
+                    <button type="button" class="btn-processar">Processar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <main class="container-chamados">
+        </main>
+
+   
+        </main>
+        <script src="script.js?v=2"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+pdfplumber
+groq
+python-dotenv
+Flask
+Flask-Cors
